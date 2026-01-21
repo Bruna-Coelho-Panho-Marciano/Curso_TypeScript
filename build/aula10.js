@@ -1,0 +1,13 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+let variavelNull = null;
+let variavelUndefined = undefined;
+let variavelUnknown = "Pode ser qualquer coisa";
+let vname;
+vname = null;
+console.log(vname);
+let vname2;
+console.log(vname2);
+let vname3 = vname;
+let vnum = vname3;
+console.log(vname3);

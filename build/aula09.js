@@ -1,0 +1,44 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var dias;
+(function (dias) {
+    dias[dias["domingo"] = 0] = "domingo";
+    dias[dias["segunda"] = 1] = "segunda";
+    dias[dias["terca"] = 2] = "terca";
+    dias[dias["quarta"] = 3] = "quarta";
+    dias[dias["quinta"] = 4] = "quinta";
+    dias[dias["sexta"] = 5] = "sexta";
+    dias[dias["sabado"] = 6] = "sabado";
+})(dias || (dias = {}));
+console.log(dias.domingo);
+console.log(dias["domingo"]);
+console.log(dias[1]);
+const d = new Date();
+console.log(d.getDate());
+console.log(dias[d.getDay()]);
+console.log(dias[d.getMonth()]);
+var cores;
+(function (cores) {
+    cores["branco"] = "#fff";
+    cores["preto"] = "#000";
+    cores["vermelho"] = "#ff0000";
+    cores["verde"] = "#00ff00";
+    cores["azul"] = "#0000ff";
+})(cores || (cores = {}));
+console.log(cores.branco);
+console.log(cores["vermelho"]);
+console.log(cores.azul);
+var tipoUsuario;
+(function (tipoUsuario) {
+    tipoUsuario[tipoUsuario["USER"] = 0] = "USER";
+    tipoUsuario[tipoUsuario["ADMIN"] = 1] = "ADMIN";
+    tipoUsuario[tipoUsuario["SUPER"] = 2] = "SUPER";
+})(tipoUsuario || (tipoUsuario = {}));
+console.log(tipoUsuario.USER);
+console.log(tipoUsuario.ADMIN);
+console.log(tipoUsuario.SUPER);
+console.log(tipoUsuario[0]);
+console.log(tipoUsuario[1]);
+console.log(tipoUsuario[2]);
+const tp = tipoUsuario.SUPER;
+console.log(tp);

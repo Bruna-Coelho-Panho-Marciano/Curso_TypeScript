@@ -1,0 +1,13 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+let vteste;
+vteste = "Bruna";
+vteste = 25;
+vteste = true;
+let cursos = ["TypeScript", "JavaScript", "Angular"];
+let values = [10, 20, 30, 40, 50];
+cursos.push("ReactJS");
+values.push(60);
+console.log(cursos);
+console.log(values);
+console.log(vteste);

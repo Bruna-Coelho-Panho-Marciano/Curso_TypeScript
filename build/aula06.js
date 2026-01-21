@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+let numeros = [10, 20, 30, 40, 50];
+numeros.push(60);
+numeros.unshift(5);
+numeros.pop();
+numeros.shift();
+console.log(numeros);
+let numeros_readonly = [100, 200, 300, 400, 500];
+console.log(numeros_readonly);
